@@ -5,3 +5,8 @@ GET http://localhost:3001/api/persons/
 
 # @name getInfo
 GET http://localhost:3001/info
+
+###
+
+# @name getPersonById
+GET http://localhost:3001/api/persons/4
