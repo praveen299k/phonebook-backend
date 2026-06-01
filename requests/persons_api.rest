@@ -15,3 +15,14 @@ GET http://localhost:3001/api/persons/4
 
 # @name deletePersonById
 DELETE http://localhost:3001/api/persons/6
+
+###
+
+# @name createPerson
+POST http://localhost:3001/api/persons/
+Content-Type: application/json
+
+{
+    "name": "David",
+    "number": "39-44-5323523"
+}
